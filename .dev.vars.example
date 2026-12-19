@@ -1,0 +1,8 @@
+MYSQL_HOST="public-mysql-host.example.com"
+MYSQL_PORT="3306"
+MYSQL_DATABASE="triple_a_water_iot"
+MYSQL_USER="database_user"
+MYSQL_PASSWORD="replace-with-local-password"
+JWT_SECRET="replace-with-random-secret"
+ADMIN_USERNAME="Double AA"
+ADMIN_PASSWORD_HASH="$2y$12$replace-with-existing-admin-bcrypt-hash"
